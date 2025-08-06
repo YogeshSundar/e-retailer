@@ -1,0 +1,351 @@
+{
+  "project_info": {
+    "project_number": "877730114229",
+    "firebase_url": "https://ecom-a8891-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ecom-a8891",
+    "storage_bucket": "ecom-a8891.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:8ab189bd34f8f2bbeb6cfc",
+        "android_client_info": {
+          "package_name": "com.company.wholeselar_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:1053be45c9eafd1beb6cfc",
+        "android_client_info": {
+          "package_name": "com.ecommerceHappyAdmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:31a000238780aabaeb6cfc",
+        "android_client_info": {
+          "package_name": "com.ecommerce_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-ub5is43e29070sfr6bi4llts32uh9en2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ecommerce_admin",
+            "certificate_hash": "546c669f276301218783e5e09f657ab038831521"
+          }
+        },
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:53442a704b010372eb6cfc",
+        "android_client_info": {
+          "package_name": "com.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:3637b76304ae6338eb6cfc",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:b1854959ba288c5deb6cfc",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:a241be4e8ff597b0eb6cfc",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_user_application"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-ffbpa77am69hai2mcnvb8s52293iu3cu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerce_user_application",
+            "certificate_hash": "546c669f276301218783e5e09f657ab038831521"
+          }
+        },
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:3b385be3b5204644eb6cfc",
+        "android_client_info": {
+          "package_name": "com.happy_click"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877730114229:android:72b9781dcb399ab9eb6cfc",
+        "android_client_info": {
+          "package_name": "com.happy_click_retailer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcbghJyN5MGjVfnd5D_vvvydXTPslyvA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877730114229-hbl5l3ttj87mi4ndo8ov2jmfqa81gs4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "877730114229-1f43t7hfd83n0q2u7906cs8btngoa5s5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceAdmin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
